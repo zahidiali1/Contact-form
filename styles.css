@@ -1,0 +1,60 @@
+body {
+  font-family: Georgia;
+  background-image: radial-gradient(circle at center, antiquewhite, saddlebrown);
+  height: 100vh;
+  padding: auto;
+  margin: 0;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+h2 {
+  color: saddlebrown;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 30px;
+  margin: 380px 60px;
+  display: block; 
+  border-radius: 5px;
+  box-shadow: 0 2px 4px white;
+  width: auto;
+  flex-direction: column;
+  text-align: center;
+}
+
+label {
+  margin: auto;
+  color: black;
+  text-align: center;
+}
+
+input, textarea {
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 21px;
+  width: 25vw;
+  max-width: 30vw;
+  padding: 7px;
+  text-align: center;
+  border: 1.5px solid saddlebrown;
+  border-radius: 5px;
+}
+
+button {
+  background-color: saddlebrown;
+  color: white;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 2px solid saddlebrown;
+  transition: 0.5s ease;
+}
+
+button:hover {
+  background-color: antiquewhite;
+  color: saddlebrown;
+}
+
